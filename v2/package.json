@@ -1,0 +1,25 @@
+{
+  "name": "argos-abo-waechter",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Argos Abo-Wächter – Übersicht über Abos, automatische Zahlungen und Geräte",
+  "author": "VrilyaSS",
+  "type": "module",
+  "main": "desktop/main.cjs",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "desktop": "npm run build && electron .",
+    "symbol": "electron desktop/icon-bauen.cjs",
+    "exe": "npm run build && node desktop/paket.cjs"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "electron": "^45.6.0",
+    "electron-builder": "^26.18.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  }
+}
