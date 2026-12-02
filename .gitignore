@@ -1,0 +1,13 @@
+# Abhängigkeiten und Build-Ausgaben
+node_modules/
+dist/
+
+# PRIVATE DATEN – niemals hochladen (Repo und GitHub Pages sind öffentlich)
+**/data/startdaten.json
+**/*export*.json
+**/*.argos.json
+
+# v2: Windows-Version – Bau-Ergebnisse und Testdaten nie hochladen
+**/release/
+**/desktop-daten/
+**/*.argos-set

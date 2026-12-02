@@ -1,0 +1,17 @@
+{
+  "name": "argos-abo-waechter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Argos Abo-Wächter – Übersicht über Abos, automatische Zahlungen und Geräte",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  }
+}
