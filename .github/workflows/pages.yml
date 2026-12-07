@@ -1,4 +1,4 @@
-# Baut die Web-App (Ordner v1) und veröffentlicht sie auf GitHub Pages.
+# Baut die Web-App (Ordner v3, neueste Version) und veröffentlicht sie auf GitHub Pages.
 # Enthält NUR Programmcode – die privaten Daten liegen verschlüsselt im separaten privaten Repo.
 name: GitHub Pages
 
@@ -21,7 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: v1
+        working-directory: v3
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -31,7 +31,7 @@ jobs:
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: v1/dist
+          path: v3/dist
 
   veroeffentlichen:
     needs: bauen
